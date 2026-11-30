@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jamjamgorilla&style=for-the-badge&color=2f8a52&label=visitors" alt="Visitors">
   <a href="https://github.com/jamolang/jamo"><img src="https://img.shields.io/badge/made-the%20Jamo%20language-d6245a?style=for-the-badge&labelColor=0b1a14" alt="Made the Jamo language"></a>
+  <a href="https://jamolang.online"><img src="https://img.shields.io/badge/website-jamolang.online-2f8a52?style=for-the-badge&labelColor=0b1a14" alt="Website: jamolang.online"></a>
 </p>
 
 <p align="center">
